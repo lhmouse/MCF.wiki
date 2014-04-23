@@ -1,1 +1,1 @@
-Welcome to the MCF wiki!
+It meows!
