@@ -5,7 +5,7 @@
 1. Use `bool` where possible. Avoid `_Bool` or `int`. `BOOL` is **not a thing**.
 2. **No** function will call `longjmp()`.
 3. Add macros in headers for C++, which usually expand to nothing in C, but expand to proper `extern "C"`, `noexcept` etc in C++.
-4. Do not use `-fexceptions`. No function will be allowed to throw exceptions directly or indirectly. Hence all functions **must** be seen as `noexcept` in C++.
+4. Do not use `-fexceptions`. **No** function will be allowed to throw exceptions _directly or indirectly_. Hence all functions **must** be seen as `noexcept` in C++.
 
 ### C++
 
