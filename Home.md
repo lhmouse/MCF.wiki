@@ -1,5 +1,12 @@
 # Be Legitimate. Period.
 
+### C
+
+1. Use `bool` where possible. Avoid `_Bool` or `int`. `BOOL` is **not a thing**.
+2. **No** function will call `longjmp()`.
+3. Add macros in headers for C++, which usually expand to nothing in C, but expand to proper `extern "C"`, `noexcept` etc in C++.
+4. Do not use `-fexceptions`. No function will be allowed to throw exceptions directly or indirectly. Hence all functions **must** be seen as `noexcept` in C++.
+
 ### C++
 
 1. Do not use `delete` or `delete[]`. Use of `new` or `new[]` is *deprecated*. Use `std::make_unique` and `std::vector` where possible.
