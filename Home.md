@@ -1,5 +1,9 @@
 # Be Legitimate. Period.
 
+### General
+
+1. Use tabs for _indentation_ and spaces for _alignment_. Do not mistake one for the other. If a language requires you to use tabs where spaces are generally expected, or vice versa, that language will disappear.
+
 ### C
 
 1. Use `bool` where possible. Avoid `_Bool` or `int`. `BOOL` is **not a thing**.
