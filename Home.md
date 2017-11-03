@@ -14,7 +14,7 @@
 
 ### C++
 
-1. Do not use `delete` or `delete[]`. Use of `new` or `new[]` is *deprecated*. Use `std::make_unique` and `std::vector` where possible.
+1. Do not use `delete` or `delete[]`. Use of `new` or `new[]` is *deprecated*. Use `std::make_unique` or `std::vector` where possible.
 2. Prefer **unsigned** integers to signed ones. Do not use signed ones unless you *have* to.
 3. Use **declarative** integral types such as `std::size_t`, `std::ptrdiff_t`, `std::int32_t` etc. Never mistake `long` for `std::int64_t` whatsoever. **Avoid** plain `int`.
 4. Always *declare* a **virtual** destructor as the **first** virtual function of the class it belongs to.
