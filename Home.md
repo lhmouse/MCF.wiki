@@ -20,8 +20,9 @@
 3. Use **declarative** integral types such as `std::size_t`, `std::ptrdiff_t`, `std::int32_t` etc. Never mistake `long` for `std::int64_t` whatsoever. Avoid plain `int`.
 4. Always *declare* a **virtual** destructor as the **first** virtual function of the class it belongs to.
 5. Do not *define* the virtual destructor of a class (but not that of a *class template*) in a header, including ones declared or defined _implicitly_. That is, should it be useful, *declare* it explicitly in that header, then define it elsewhere.
-6. Do not overload the **unary** `operator&()`.
-7. `virtual` bases must be _stateless_.
+6. `virtual` bases must be _stateless_.
+7. No move constructor, move assignment operator or ADL'd `swap` functions shall throw exceptions.
+8. No unary `operator&` (the address-of operator), `operator&&` (the logical and operator) or `operator||` (the logical or operator) shall be overloaded.
 
 ### Git
 
