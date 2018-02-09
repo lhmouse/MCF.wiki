@@ -30,7 +30,7 @@
 |`n8`|Exact type|`int8_t`/`int_fast8_t`/`int_least8_t`|`int8_t n8Choice;`|
 |`o`||||
 |`p`|Type modifier|A _pointer_/`unique_ptr`/`shared_ptr` to | default void|`unsigned char *pbyPayload;`|
-|`qw`|Exact type|_ULONGLONG_ (aka `unsigned long long`)|`ULONGLONG qwFileSize;`|
+|`qw`|Exact type|`ULONGLONG` (aka `unsigned long long`)|`ULONGLONG qwFileSize;`|
 |`r`||||
 |`s_`|Storage and linkage modifier|_Static storage duration_ with _internal or no linkage_|`static ConditionVariable s_condTermination;`|
 |`s16z`|Exact type|A pointer to a _zero-terminated string_ of _cv_ `char16_t`s|`const char16_t *pc16zSource;`|
