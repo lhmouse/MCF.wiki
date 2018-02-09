@@ -48,7 +48,7 @@
 |`v`|General|An object unspecified otherwise|`Mutex vMapMutex;`|
 |`w`|Exact type|`WORD` (aka `unsigned short`)|`WORD wCharAttributes;`|
 |`wc`|Exact type|`wchar_t`|`wchar_t wcCodeUnit;`|
-|`wsz`|Type modifier|A pointer to a `zero-terminated string_ of _cv_ `wchar_t`|`const wchar_t *pwszMessage;`|
+|`wsz`|Type modifier|A pointer to a _zero-terminated string_ of _cv_ `wchar_t`|`const wchar_t *pwszMessage;`|
 |`x_`|Storage and linkage modifier|A _private_ _non-static_ _data member_|`class FancyClass { private: std::uint64_t x_u64BitsTotal; };`|
 |`y_`|Storage and linkage modifier|A _protected_ _non-static_ _data member_|`class FancyBase { protected: std::uint64_t x_u64BitsTotal; };`|
 |`z`||||
